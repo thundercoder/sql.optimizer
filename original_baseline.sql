@@ -1,0 +1,14 @@
+-- =============================================================================
+-- ORIGINAL BASELINE QUERY
+-- =============================================================================
+-- Paste your original (slow) production query here.
+-- This file is the source of truth: benchmark.py compares every candidate
+-- against it using EXCEPT ALL semantics to guarantee data integrity.
+--
+-- Example:
+--   SELECT col1, col2, col3
+--   FROM   dbo.YourTable t
+--   JOIN   dbo.AnotherTable a ON a.Id = t.Id
+--   WHERE  t.Status = 1
+--   ORDER  BY t.CreatedAt DESC;
+

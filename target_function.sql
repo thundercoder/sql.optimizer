@@ -1,0 +1,13 @@
+-- =============================================================================
+-- TARGET QUERY (AI edits this file)
+-- =============================================================================
+-- Start by pasting the same query from original_baseline.sql here.
+-- The AI agent will iteratively modify this file to improve performance
+-- while benchmark.py ensures every change produces identical results.
+--
+-- Example:
+--   SELECT col1, col2, col3
+--   FROM   dbo.YourTable t
+--   JOIN   dbo.AnotherTable a ON a.Id = t.Id
+--   WHERE  t.Status = 1
+--   ORDER  BY t.CreatedAt DESC;

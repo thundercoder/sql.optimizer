@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment
+.env
+*.log
+
+# Analyzer output (regenerated on each run)
+analyzer_log.md
+
+
